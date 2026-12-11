@@ -1,0 +1,5 @@
+config,tok_per_sec,vram_mb,ctx,usd_per_hr,usd_per_1M_tokens,model_gb
+CPU only,3.3,857,2048,0.17,14.31,4.68
+"GPU full, ctx 2048",39.2,4735,2048,0.526,3.73,4.68
+"GPU full, ctx 4096",38.5,4851,4096,0.526,3.8,4.68
+"Q8_0 GPU, ctx 2048",27.4,7731,2048,0.526,5.33,8.1

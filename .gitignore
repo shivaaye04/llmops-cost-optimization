@@ -1,0 +1,10 @@
+_pycache_/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.env
+*.gguf
+models/
+k8s/secret.yaml
